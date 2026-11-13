@@ -1,0 +1,7 @@
+path: /home/penisko/INFORMATICS/BP/car-defect-detection/data/out
+train: images/train
+val: images/valid
+test: images/test
+names:
+  0: dent
+  1: scratch
