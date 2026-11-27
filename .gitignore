@@ -4,7 +4,6 @@ __pycache__/
 .ultralytics/
 .cache/
 runs/
-results/
 *.pt
 data/**
 !data/.gitkeep

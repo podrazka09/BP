@@ -1,0 +1,360 @@
+Obrázok: -07_jpg.rf.cf0c06a85b3b1b7face82d2dc6733e54.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: -_2022090721122012_jpg.rf.e03aadccaf766afd8e3e9ea6b40b6099.jpg
+Detekcie: {}
+
+Obrázok: -_20221006170048_jpg.rf.a24dbe6e49afb82977633942b024cc24.jpg
+Detekcie: {}
+
+Obrázok: -_2022121216360920_jpg.rf.91cde73820c29d12e4f13bb61b378ce3.jpg
+Detekcie: {}
+
+Obrázok: -_2022121216360923_jpg.rf.bd1df30dea561862e354f5dadc4d5cf9.jpg
+Detekcie: {}
+
+Obrázok: -_202212121636098_jpg.rf.d25c5d0f37ce1b1b628a49fc75af94e4.jpg
+Detekcie: {}
+
+Obrázok: -_202308231702245_jpg.rf.3aec766eb929c2b3989e5e26175ce7d2.jpg
+Detekcie: {}
+
+Obrázok: -_20240118142314_jpg.rf.0139d5e080f35373c60b74bd314bcea7.jpg
+Detekcie: {}
+
+Obrázok: -_20240120104120_jpg.rf.0b41928f41ab177593bf2aa3dd3e9287.jpg
+Detekcie: {}
+
+Obrázok: -_20240120104125_jpg.rf.f798015b612de7bf8ebf80a625a462ca.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: -_20240120104132_jpg.rf.49d445b03abdbb189af1a47d9c833b46.jpg
+Detekcie: {}
+
+Obrázok: -_25_jpg.rf.6a3cebddfe396f75763de13701b81012.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: -_25_jpg.rf.778c54ff47f63e042202ad292ad0b70a.jpg
+Detekcie: {}
+
+Obrázok: 001536_jpg.rf.a7457cbb912dc58406762af2114672b3.jpg
+Detekcie: {}
+
+Obrázok: 0017_jpg.rf.13e624e75786e9b148974c49ddaad167.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 0024_jpg.rf.6144a031565fdf5b020279ba1b936dda.jpg
+Detekcie: {}
+
+Obrázok: 0106_JPEG.rf.4eca08aced1bc7b529b3964e14dccfbe.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 0113_JPEG.rf.dad231d52d689a27b90953bddaa3f754.jpg
+Detekcie: {}
+
+Obrázok: 0133_JPEG.rf.e766147b89d18284066b92fd4c346f95.jpg
+Detekcie: {}
+
+Obrázok: 0144_JPEG.rf.b52f3382f977e8460c2c2a2a959d12a6.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 0155_JPEG.rf.a9c324f4a7bdbdb6984251e8c4bc8290.jpg
+Detekcie: {}
+
+Obrázok: 0157_jpeg.rf.321e447db0c1b0bb57e886987e1b2c3b.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 016_jpg.rf.97e435020f2d6b4c3a96b4932c9a8385.jpg
+Detekcie: {}
+
+Obrázok: 016_jpg.rf.fd91256d8234248a65153e74505ad71b.jpg
+Detekcie: {}
+
+Obrázok: 017_jpg.rf.90bb217684bc4cf68c51c2d3a223e4aa.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 01GCP76E9N9E501H3FGJZ7WRRB_jpeg.rf.1889b2ab043f9f0f88e3d6bb79d27e46.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 01GCP76ECSTB6PQ81EDSFNH7E0_jpeg.rf.20cd666fdff10d78effd051756643e88.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76FQY0F1WBG621DQTHGYY_jpeg.rf.5781f31c05b51b8f4132a19315306665.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76G9SBCVEMYW2P1EFXTGG_jpeg.rf.b7a63e1d1ade62165224674c245b4fe1.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76GYXEY5WR004AM468MQP_jpeg.rf.251692df4dd11367bb8e67ea16caff0b.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76HBVBGE54PDSC4PZPRQ1_jpeg.rf.5964c48d5cc56578529e16d3117a6eb7.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 01GCP76HGMDHHNJ764KATWMN5W_jpeg.rf.daf566dac64c68645ce5d129387d4bdc.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76HRB0JK9GTB4XGHJ15JN_jpeg.rf.53a8443dd8d86b77ac0416abfe0ff505.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 01GCP76JP38P0Q4T1DJ9C5P51B_jpeg.rf.3b34e1ffb50bb29fff0b50df9fb56e41.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 01GCP76JR0V8WR872S65ZA46RC_jpeg.rf.bd96f5e3f89ddf410a2ba47030055a31.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76K27F840BV0T67B3CFJF_jpeg.rf.1f9cbf6be25d5f33048fd47c0e686446.jpg
+Detekcie: {'dent': 3}
+
+Obrázok: 01GCP76MMF9XC81DV3ZTYKHMZV_jpeg.rf.bb4f00f2be1a5de6b9b1bb517eee6d5b.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76MMYYAYG9B35ZEXAFWW0_jpeg.rf.32921c12647b37f600383f8a6c055f64.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76NQ9GMEYZNNRSZRGZQXQ_jpeg.rf.5b99559bae5260ce48b2ec23bbd27451.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 01GCP76PD2K52DBQ2A0CJYAJQV_jpeg.rf.0f0052ea3d39d60219e30aa81d774b67.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 01GCP76PE7VVD797N30689H4GK_jpeg.rf.2dba8830bc449cd61d0c5ef6c8d65253.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 01GCP76PEJNHWKC4GDHDZYA6AE_jpeg.rf.99fef7a81d06cf82c180f5ecb9f52f75.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76PY7CPJNC2KXM96EYT0C_jpeg.rf.bae666335c0a5be1640ce85e53b64190.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 01GCP76Q3G10D5D12SM36EFTG2_jpeg.rf.64aa2b70f56c978ff7651ac750f27763.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76QJSAS6CG9MZ7WADB807_jpeg.rf.8f97118aa1b7c9efa87fe3c12f5104b2.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76QVNZ6K4R1Y6X59W8NJ9_jpeg.rf.88b15e78038555df7d2f91b5e25ea454.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 01GCP76QW13WFNC2VQW5YV6GJ9_jpeg.rf.153bad595c51a7e1e91046e46371469b.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76R24NEQHSEN59WZKF486_jpeg.rf.519f2d9c84cd4f98cb28bbfc7035428e.jpg
+Detekcie: {'scratch': 2}
+
+Obrázok: 01GCP76RH4KRKYBMHGW4R6XB1S_jpeg.rf.f87d67b88fd125b265d5ee93d3240042.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76RMC9BRWGDM0NHX6ZN5P_jpeg.rf.4eaa55f5d0f21a8a72aebf8276b33d52.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76RWG7RYH8SAQ2QQWDAAQ_jpeg.rf.5095c0d70ba33e9744b71341a628ecae.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 01GCP76S2MJ5R0EN9P1CSD9TEA_jpeg.rf.777c9467eb552b3c0839a89517a3bdb1.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76S3TNBK88GE8NQ15BW3E_jpeg.rf.2995858b56dcff82e1ef7e188957bab8.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76SAWR8MQACFDEN0A2XBF_jpeg.rf.0f0ea66f7bacccc354880eaa3bcb3b6d.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76STG8Z3E81DDWVB2KHVH_jpeg.rf.e11bd23cf4db70e9eccc6f6d4c681ca0.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76SWD9E7VWT75P6YFXJKJ_jpeg.rf.0359303271e56fe8b080b8d899c919f6.jpg
+Detekcie: {}
+
+Obrázok: 01GCP76WVEVHSFZ8PAKXJMNNGA_jpeg.rf.2c0b8aea5e4448b09b3e0439cb018278.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 01GCP76X5QM6MDH1NRNGA2A279_jpeg.rf.12995c71ff55f8016a778fa9705ccc88.jpg
+Detekcie: {'scratch': 2, 'dent': 1}
+
+Obrázok: 01GCP76XDMV4QYGXBMWZJR3HWY_jpeg.rf.bd4fea6a11eaae5d9f49f4ca8442aca5.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 01GCP76XMZZ2A5SY45J8DJKA1Y_jpeg.rf.256f63cdf5dceb64aacde8a09363acd4.jpg
+Detekcie: {}
+
+Obrázok: 01GCP9CSWSSSDP5FYYBWCQYZG3_jpeg.rf.3adf72bcdc4246b9522ebfdafccde26f.jpg
+Detekcie: {}
+
+Obrázok: 01GCPB1TS4VGC777EG0W7C6PH9_jpeg.rf.ab3063d5748ff46769d1232bb9b63d1e.jpg
+Detekcie: {}
+
+Obrázok: 01GCPC1TFZAPD04G21HYY2FG2V_jpeg.rf.2abd05c15c0eea7105e890622a666d8b.jpg
+Detekcie: {}
+
+Obrázok: 01GCPCRNC7KS692GEEAKWR0VW9_jpeg.rf.4e046f0022d679605d9d7c114f66b65c.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 0201_JPEG.rf.7318a4869ded98486ae088c9cfb0087a.jpg
+Detekcie: {}
+
+Obrázok: 0267_JPEG.rf.7117cc30788d709befc74f26e404b1e1.jpg
+Detekcie: {}
+
+Obrázok: 0312_JPEG.rf.034bea90a9ea351efc008c71f6b5db5e.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 0313_JPEG.rf.ca185e53a328933bc966b194f8dfa520.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 0448_JPEG.rf.d3d286a20b6fd02cde419788104b7172.jpg
+Detekcie: {'dent': 1}
+
+Obrázok: 045_jpg.rf.183ee0a06b8b8c883005185e91e446a9.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 0589_JPEG.rf.12146f0147ee0b7b06567edfd61bd235.jpg
+Detekcie: {}
+
+Obrázok: 0710_jpeg.rf.6e409016d8c7f4d6d37e20d148d30800.jpg
+Detekcie: {}
+
+Obrázok: 0871_JPEG.rf.fba5e2746a678333f558c3e780849e27.jpg
+Detekcie: {}
+
+Obrázok: 0884_JPEG.rf.4bc9a9e7a5106bb9e8351b362452bfa5.jpg
+Detekcie: {}
+
+Obrázok: 0a4c5cc5-e377-415e-b5c5-609874de0ab0_jpg.rf.2b8b958e0d59d84bf9cb5ccedf35d0db.jpg
+Detekcie: {}
+
+Obrázok: 1000_F_228138547_PtBDB2LZONBreqUMDDX1OAIVIjXFdBQs_jpg.rf.f32eeb6b61a4a95e4c8087ad96012bef.jpg
+Detekcie: {}
+
+Obrázok: 1000_F_95706065_xiPW5I7RTZHFBnwFSOfzKokcM0A4XEOL_jpg.rf.edd0b7fa3cb7b1a8957c59bc5dd327e3.jpg
+Detekcie: {}
+
+Obrázok: 108_jpg.rf.f87723abefb917183d0309eb22c0f6e2.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 127305-Photo2_jpg.rf.a79ffd61f0f0a92a9e3bd9a2104628d3.jpg
+Detekcie: {}
+
+Obrázok: 130_6_jpg.rf.031063268606e583d46903f0ef3b6c4e.jpg
+Detekcie: {'scratch': 3}
+
+Obrázok: 153_Car-Scratch-Repair-Guide_jpg.rf.394f32f11f04c31a788d5c2881f659b4.jpg
+Detekcie: {'scratch': 4}
+
+Obrázok: 16_jpg.rf.7fa1c3df29a8ab558474080007080463.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 195_6_jpg.rf.6c261936d34078b7181f1409ca88b0d2.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 19_jpg.rf.5522d314210293054821ad534bd639cf.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 216_Auto-Body-Compound-Care-Set-100ml-Car-Scratch-Repair-Tool-Car-Wax-Compound-Scratch-Repair-Kits-2_jpg.rf.45be42ed623d786b9f65e273c753d06d.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 23_jpg.rf.b4fd5e44b5b4269311e4865bfd80a99b.jpg
+Detekcie: {}
+
+Obrázok: 24_jpg.rf.99cdbc00b5440bbf23a3855f08aa9f96.jpg
+Detekcie: {}
+
+Obrázok: 25_jpg.rf.60b297174603ba8d1a7da49253f05033.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 268_instant-expert-fix-scratch-post_jpg.rf.fa7b0b4b302fba86d7b9ab91e92f193a.jpg
+Detekcie: {}
+
+Obrázok: 274750869_5224902777553715_7790819753171746290_n_jpg.rf.66298ff5641cf5818855ecff4cdbfabf.jpg
+Detekcie: {}
+
+Obrázok: 313_Car_Scratch_Remover9_jpg.rf.120a82ae9df453fbcf5d852b934c58f5.jpg
+Detekcie: {}
+
+Obrázok: 31_jpg.rf.88daeb47ad57b334e24844117197adf2.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 34_3_jpg.rf.05c6ffda5318940b702636cf54903e3e.jpg
+Detekcie: {}
+
+Obrázok: 36_3_jpg.rf.c908bc386bd8383cb504832d6c414a89.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 411_jpg.rf.9715b8b1b2c4dc1dceb7cc012318f8c6.jpg
+Detekcie: {}
+
+Obrázok: 45_jpg.rf.5a6d8decde2006e94ecd82db830fdc96.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 48_jpg.rf.5be03f2f9dbd7bbf90cf933c266690b0.jpg
+Detekcie: {}
+
+Obrázok: 53_scratch-on-a-car-body_t20_oR8NR8-1200x901_jpg.rf.4437c5ef7275bde11bc1d18399d762da.jpg
+Detekcie: {'scratch': 2}
+
+Obrázok: 66_6_jpg.rf.b797a836c79f77ff7e070ef45ea07b77.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 6Wgsos_NS6SmxYj0XxdIEg_jpg.rf.569448d47cb50f4107e589de2f1991db.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 71_jpg.rf.52ce5a01f1e26bd675e14c79cfc384e9.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: 75_1552739-blg3-480w_jpg.rf.d37b1d2de8ec837ddfdbec4539d640dd.jpg
+Detekcie: {}
+
+Obrázok: 84_autoleadersblog-scaled_jpg.rf.e193eee9f68cea8f81a8ab9e8fb9c8a5.jpg
+Detekcie: {}
+
+Obrázok: 91_525853d1301567094-car-scratch-remover-dscn0295_jpg.rf.3714eaa6254de203e7b52cfcea6d1fe5.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: IMG20200608105930_jpg.rf.054df0e3eeddec0f0891d3e56491559f.jpg
+Detekcie: {}
+
+Obrázok: IMG_7427-20240124-134337-_JPG.rf.3a1df6b513f4337ca54416f08a034fcc.jpg
+Detekcie: {'scratch': 2}
+
+Obrázok: IMG_7436-20240124-134352-_JPG.rf.c53fabc50a786f423c27e08e684997a9.jpg
+Detekcie: {}
+
+Obrázok: IMG_8087-20240131-083130-_JPG.rf.19a4e1c2df0eb80d88ae82179822ff6b.jpg
+Detekcie: {}
+
+Obrázok: Scratch_original_image15-jpg_f5467fb3-fd5b-424e-bdd4-00369f2821da_jpg.rf.9f42fb3a9e2462c74944243ca4f860ff.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: Scratch_original_image49-jpg_64defa26-f2b1-4a0a-a9ee-8e1020632218_jpg.rf.1ade880103920844d619f08155a845cf.jpg
+Detekcie: {'scratch': 2}
+
+Obrázok: car-bumper-repair_jpg.rf.c10235ea7c16cd0950a367aceb8f1499.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: minor_226_JPEG_jpg.rf.050f0b35135d4226c35f4299347a25cf.jpg
+Detekcie: {'scratch': 1, 'dent': 1}
+
+Obrázok: smallscratches_original_14-jpg_e9ebeec3-cefc-49df-80fc-71bcf38e19d3_jpg.rf.c336078fb4a6ec64599f38d74de955e7.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: smallscratches_original_7-jpg_2aa38808-90ff-459b-88dc-ef50d7da8b25_jpg.rf.e96f98b7fbf9653ed12c52de6af80982.jpg
+Detekcie: {}
+
+Obrázok: smallscratches_original_7-jpg_4761978b-b115-4a2a-b883-508baae464ae_jpg.rf.f9dcc0a8e0a3bd9ada58c91d19ecf687.jpg
+Detekcie: {}
+
+Obrázok: smallscratches_original_7-jpg_48ca4c00-ef34-47b8-908e-326bed085d03_jpg.rf.4ccef89704444a62a576bda6e8bac578.jpg
+Detekcie: {}
+
+Obrázok: smallscratches_original_7-jpg_63d9df3e-f3da-4ef1-96ea-b88364d1fc7d_jpg.rf.88a986baee13970e47693e905b5ab1b6.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: smallscratches_original_7-jpg_7d0e92e9-9f0b-414a-bf01-51a1a9d3749e_jpg.rf.1ee167e96ab1f7672a358cfaff35a1b6.jpg
+Detekcie: {'scratch': 1}
+
+Obrázok: smallscratches_original_7-jpg_c6eeb268-a9a4-43f8-97d1-fd29d600b1ac_jpg.rf.ea60bb1a1faf6474ab11d132de2f5287.jpg
+Detekcie: {}
+
+celkove detekcie:
+dent: 17
+scratch: 49
