@@ -6,23 +6,22 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def main():
-    model_subor = ROOT / "yolo26n.pt"
-    if not model_subor.is_file():
-        raise FileNotFoundError(f"Model neexistuje: {model_subor}")
+    model_subor = ROOT / "yolo26s.pt"
 
     model = YOLO(str(model_subor))
     model.train(
         data=str(ROOT / "data/out.yaml"),
-        epochs=10,
-        imgsz=320,
-        batch=4,
+        epochs=100,
+        imgsz=960,
+        batch=0.7,
         fraction=1.0,
         device=0,
-        workers=0,
+        workers=2,
+        cache=False,
         seed=42,
         patience=10,
         project=str(ROOT / "runs/detect"),
-        name="yolo26n_full_10ep_320",
+        name="yolo26s_full_100ep_960",
     )
     print("najlepsi model:", model.trainer.best)
 

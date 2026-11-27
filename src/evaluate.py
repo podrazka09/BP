@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 from ultralytics import YOLO
 
 ROOT = Path(__file__).resolve().parents[1]
-model_subor = ROOT / "runs/detect/yolo26n_full_10ep_320-2/weights/best.pt"
+model_subor = ROOT / "runs/detect/yolo26s_full_100ep_960/weights/best.pt"
 sada = "val"
 if not model_subor.is_file():
     raise FileNotFoundError(f"Model neexistuje: {model_subor}")
@@ -14,7 +14,7 @@ vystup = ROOT / "results/vyhodnotenie" / model_subor.parent.parent.name / sada
 metriky = model.val(
     data=str(ROOT / "data/out.yaml"),
     split=sada,
-    imgsz=320,
+    imgsz=640,
     batch=4,
     device=0,
     workers=0,
@@ -39,6 +39,11 @@ print("Model:", model_subor)
 print(f"Sada: {sada}\n")
 for nazov, hodnota, popis in zip(nazvy, hodnoty, popisy):
     print(f"{nazov}: {hodnota:.2%} — {popis}")
+
+print("\nVysledky podla tried:")
+for i, trieda in enumerate(metriky.box.ap_class_index):
+    print(f"{metriky.names[int(trieda)]}: Precision {metriky.box.p[i]:.2%}, "
+          f"Recall {metriky.box.r[i]:.2%}, mAP50 {metriky.box.ap50[i]:.2%}")
 
 fig, ax = plt.subplots(figsize=(9, 6))
 farby = ["blue", "green", "orange", "red"]

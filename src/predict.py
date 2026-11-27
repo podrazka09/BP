@@ -5,7 +5,7 @@ import cv2
 from ultralytics import YOLO
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL_PATH = ROOT / "runs/detect/yolo26n_full_10ep_320-2/weights/best.pt"
+MODEL_PATH = ROOT / "runs/detect/yolo26s_full_100ep_960/weights/best.pt"
 TEST_IMAGES = ROOT / "data/out/images/test"
 OUTPUT_DIR = ROOT / "results/predictions" / MODEL_PATH.parent.parent.name
 CONFIDENCE = 0.25
@@ -22,7 +22,7 @@ report_lines = []
 
 for result in model.predict(
     source=str(TEST_IMAGES),
-    imgsz=320,
+    imgsz=640,
     conf=CONFIDENCE,
     device=0,
     stream=True,
